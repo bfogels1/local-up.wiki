@@ -24,7 +24,7 @@
 
 # 4/4/2019
 * Customer sign-up
-* * Preferences, geo-location filtering, price range filtering, etc...
+  * Preferences, geo-location filtering, price range filtering, etc...
 * Music Player 
 
 # 4/11/2019
