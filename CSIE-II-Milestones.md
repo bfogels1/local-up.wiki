@@ -17,7 +17,7 @@
 # 3/28/2019
 * LogIn/SignUp Page 
 * Decision on APIs
- * Spotify, Songkick, GoogleMaps (distance calculation), etc...
+  * Spotify, Songkick, GoogleMaps (distance calculation), etc...
 
 # 3/31/2019
 * **Business Plan Due**
