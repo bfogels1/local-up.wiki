@@ -1,4 +1,4 @@
-## CSIE II Milestones (as of 3/6/2019)
+## (as of 3/6/2019)
 
 # 3/7/2019
 * Mobile App vs Web App Decision 
