@@ -4,6 +4,7 @@
 * Mobile App vs Web App Decision 
 * Simplified (general) wireframe 
 * Tech Stack
+  * SQL, React Native, Swift, etc...
 
 # 3/14/2019
 * Rough Draft of Business Plan
