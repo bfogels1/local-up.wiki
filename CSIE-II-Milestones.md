@@ -8,6 +8,7 @@
 
 # 3/14/2019
 * Rough Draft of Business Plan
+* 2 min pitch
 * Well defined customer walkthroughs and wireframes
 
 # 3/15/2019
