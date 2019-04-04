@@ -1,1 +1,3 @@
-Welcome to the local-up wiki!
+Welcome to the LocalUp wiki!
+
+LocalUp is an application that connects up and coming artists with engaged, local listeners. Based on a listener’s location, our platform will generate an interactive radio that showcases musicians who are scheduled to perform locally in the coming weeks. With this interactive radio curated to the user’s location and musical preferences, the user will be able to discover local artists, learn about their backstories, and have direct interaction with the artists and their musical community. 
