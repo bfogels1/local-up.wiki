@@ -25,7 +25,7 @@
 * **Business Plan Due**
 
 # 4/4/2019
-* Customer sign-up
+* Customer set-up
   * Preferences, geo-location filtering, price range filtering, etc...
 * Music Player 
 
